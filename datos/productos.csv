@@ -1,0 +1,41 @@
+codigo,nombre,categoria,stock
+1001,Arroz 2 kg - lote 1,Granos,10
+1002,Azúcar 1 kg - lote 1,Endulzantes,17
+1003,Aceite 1 L - lote 1,Aceites,24
+1004,Avena 500 g - lote 1,Cereales,31
+1005,Lenteja 1 kg - lote 1,Granos,38
+1006,Leche UHT 1 L - lote 1,Lácteos,45
+1007,Jabón de ropa - lote 1,Aseo del hogar,52
+1008,Fréjol 1 kg - lote 1,Granos,59
+1009,Pasta dental - lote 1,Aseo personal,16
+1010,Atún 180 g - lote 1,Enlatados,23
+1011,Arroz 2 kg - lote 2,Granos,30
+1012,Azúcar 1 kg - lote 2,Endulzantes,37
+1013,Aceite 1 L - lote 2,Aceites,44
+1014,Avena 500 g - lote 2,Cereales,51
+1015,Lenteja 1 kg - lote 2,Granos,58
+1016,Leche UHT 1 L - lote 2,Lácteos,15
+1017,Jabón de ropa - lote 2,Aseo del hogar,22
+1018,Fréjol 1 kg - lote 2,Granos,29
+1019,Pasta dental - lote 2,Aseo personal,36
+1020,Atún 180 g - lote 2,Enlatados,43
+1021,Arroz 2 kg - lote 3,Granos,50
+1022,Azúcar 1 kg - lote 3,Endulzantes,57
+1023,Aceite 1 L - lote 3,Aceites,14
+1024,Avena 500 g - lote 3,Cereales,21
+1025,Lenteja 1 kg - lote 3,Granos,28
+1026,Leche UHT 1 L - lote 3,Lácteos,35
+1027,Jabón de ropa - lote 3,Aseo del hogar,42
+1028,Fréjol 1 kg - lote 3,Granos,49
+1029,Pasta dental - lote 3,Aseo personal,56
+1030,Atún 180 g - lote 3,Enlatados,13
+1031,Arroz 2 kg - lote 4,Granos,20
+1032,Azúcar 1 kg - lote 4,Endulzantes,27
+1033,Aceite 1 L - lote 4,Aceites,34
+1034,Avena 500 g - lote 4,Cereales,41
+1035,Lenteja 1 kg - lote 4,Granos,48
+1036,Leche UHT 1 L - lote 4,Lácteos,55
+1037,Jabón de ropa - lote 4,Aseo del hogar,12
+1038,Fréjol 1 kg - lote 4,Granos,19
+1039,Pasta dental - lote 4,Aseo personal,26
+1040,Atún 180 g - lote 4,Enlatados,33
