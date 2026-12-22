@@ -1,0 +1,7 @@
+n     | orden       | altura ABB | altura AVL | ms ABB | ms AVL
+1000  | correlativo |       1000 |         10 |   27.8 |    1.4
+1000  | aleatorio   |         27 |         12 |    1.9 |    1.0
+5000  | correlativo |       5000 |         13 |  128.0 |    3.3
+5000  | aleatorio   |         26 |         15 |    0.7 |    0.5
+20000 | correlativo |      20000 |         15 |  586.6 |    1.1
+20000 | aleatorio   |         38 |         17 |    1.7 |    5.1

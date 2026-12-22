@@ -1,0 +1,39 @@
+Cargados 40 insumos y 5000 donantes simulados.
+
+1 Registrar  2 Buscar  3 Ajustar stock  4 Dar de baja  5 Listar
+6 Registrar donante  7 Buscar donante  8 Estado de índices  9 ABB vs AVL  0 Salir
+Opción: Código: 1005 Lenteja 1 kg - lote 1 [Granos] x38
+
+1 Registrar  2 Buscar  3 Ajustar stock  4 Dar de baja  5 Listar
+6 Registrar donante  7 Buscar donante  8 Estado de índices  9 ABB vs AVL  0 Salir
+Opción: Código: Cantidad (+ ingreso, - despacho): Error: Ajuste inválido; stock actual: 38
+
+1 Registrar  2 Buscar  3 Ajustar stock  4 Dar de baja  5 Listar
+6 Registrar donante  7 Buscar donante  8 Estado de índices  9 ABB vs AVL  0 Salir
+Opción: Código: Error: ingrese un número entero.
+Código: Error: No existe el código 9999
+
+1 Registrar  2 Buscar  3 Ajustar stock  4 Dar de baja  5 Listar
+6 Registrar donante  7 Buscar donante  8 Estado de índices  9 ABB vs AVL  0 Salir
+Opción: Código: Dado de baja.
+
+1 Registrar  2 Buscar  3 Ajustar stock  4 Dar de baja  5 Listar
+6 Registrar donante  7 Buscar donante  8 Estado de índices  9 ABB vs AVL  0 Salir
+Opción: Código: Error: No existe el código 1005
+
+1 Registrar  2 Buscar  3 Ajustar stock  4 Dar de baja  5 Listar
+6 Registrar donante  7 Buscar donante  8 Estado de índices  9 ABB vs AVL  0 Salir
+Opción: Código: Nombre: Categoría: Stock: Registrado.
+
+1 Registrar  2 Buscar  3 Ajustar stock  4 Dar de baja  5 Listar
+6 Registrar donante  7 Buscar donante  8 Estado de índices  9 ABB vs AVL  0 Salir
+Opción: Número: DON-4999
+
+1 Registrar  2 Buscar  3 Ajustar stock  4 Dar de baja  5 Listar
+6 Registrar donante  7 Buscar donante  8 Estado de índices  9 ABB vs AVL  0 Salir
+Opción: Insumos: n=40 altura=6 AVL=true
+Donantes: n=5000 altura=13 AVL=true
+
+1 Registrar  2 Buscar  3 Ajustar stock  4 Dar de baja  5 Listar
+6 Registrar donante  7 Buscar donante  8 Estado de índices  9 ABB vs AVL  0 Salir
+Opción: 

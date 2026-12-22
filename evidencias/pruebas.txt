@@ -1,0 +1,15 @@
+CP01|Normal|Rotación LL|[20, 10, 30]|[20, 10, 30]|PASA
+CP02|Normal|Rotación RR|[20, 10, 30]|[20, 10, 30]|PASA
+CP03|Normal|Rotación LR|[20, 10, 30]|[20, 10, 30]|PASA
+CP04|Normal|Rotación RL|[20, 10, 30]|[20, 10, 30]|PASA
+CP05|Normal|Eliminar hoja, un hijo y raíz|[60, 30, 70, 35, 80]|[60, 30, 70, 35, 80]|PASA
+CP06|Normal|Eliminación AVL rebalancea|true [30, 20, 40]|true [30, 20, 40]|PASA
+CP07|Límite|Árbol vacío|0 null false|0 null false|PASA
+CP08|Límite|1000 claves correlativas|1000 10 true|1000 10 true|PASA
+CP09|Límite|Despachar todo el stock|0|0|PASA
+CP10|Error|Código duplicado|IllegalArgumentException|IllegalArgumentException|PASA
+CP11|Error|Código no positivo|IllegalArgumentException|IllegalArgumentException|PASA
+CP12|Error|Stock insuficiente|IllegalStateException|IllegalStateException|PASA
+CP13|Error|Consultar código inexistente|NoSuchElementException|NoSuchElementException|PASA
+CP14|Error|CSV con filas defectuosas|1 cargado, 3 rechazados|1 cargado, 3 rechazados|PASA
+RESULTADO: 14/14
